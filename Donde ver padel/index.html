@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dondeverpadel - Agenda Profesional</title>
+    <style>
+        :root {
+            --primary: #ff7b00; 
+            --bg: #1a1c20;
+            --card-bg: #ffffff;
+            --text-dark: #333333;
+        }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: var(--bg);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: white;
+        }
+        header {
+            background-color: #25282e;
+            width: 100%;
+            padding: 20px 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-bottom: 4px solid var(--primary);
+        }
+        .header-content { text-align: center; max-width: 800px; width: 90%; }
+        .title-area h1 { color: var(--primary); margin: 0; font-size: 2.2em; letter-spacing: 2px; }
+        .title-area p { color: white; margin: 5px 0 0; font-size: 0.9em; opacity: 0.8; }
+
+        .container { width: 95%; max-width: 900px; padding: 20px 0; }
+        
+        .section-tag {
+            background-color: var(--primary);
+            color: white;
+            padding: 6px 15px;
+            border-radius: 5px;
+            display: inline-block;
+            font-weight: bold;
+            margin: 25px 0 15px 0;
+            font-size: 0.85em;
+            text-transform: uppercase;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 15px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-right: 8px solid var(--primary);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+            color: var(--text-dark);
+        }
+        .card-info { display: flex; flex-direction: column; gap: 6px; }
+        .card-date { color: var(--primary); font-weight: bold; font-size: 0.9em; }
+        .card-players { color: var(--text-dark); font-weight: 800; font-size: 1.05em; line-height: 1.3; }
+        
+        .logo-torneo { width: 55px; height: 55px; object-fit: contain; margin-left: 10px; }
+
+        .badge-disney { background-color: #001c54; color: white; font-size: 0.75em; padding: 3px 8px; border-radius: 4px; font-weight: bold; width: fit-content; }
+        .badge-info { background-color: #444; color: white; font-size: 0.75em; padding: 3px 8px; border-radius: 4px; font-weight: bold; width: fit-content; }
+
+        .footer-promo {
+            background: #25282e;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-top: 40px;
+            border: 1px solid #333;
+        }
+        .footer-promo p { color: #ffffff; margin: 0 0 15px 0; font-size: 1.1em; }
+
+        .countdown-box {
+            background: linear-gradient(145deg, #25282e, #1a1c20);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid var(--primary);
+            margin-bottom: 15px;
+            width: 100%;
+        }
+        #timer { color: var(--primary); font-size: 1.6em; font-weight: bold; margin-top: 8px; font-family: monospace; letter-spacing: 1px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <div class="title-area">
+                <h1>DONDEVERPADEL</h1>
+                <p>Tu guía de transmisiones de pádel 🇦🇷</p>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <div class="countdown-box">
+            <div style="color: white; font-size: 0.8em; text-transform: uppercase; letter-spacing: 1px;">Riyadh Premier Padel P1</div>
+            <div id="timer">Cargando...</div>
+        </div>
+
+        <span class="section-tag">Reserve Cup Miami (Próximamente)</span>
+        <div class="grid-container">
+            <div class="card">
+                <div class="card-info">
+                    <span class="card-date">Jueves 22 de Enero</span>
+                    <span class="card-players">Jornada de Apertura<br>Coello, Tapia, Galán, Alfonso...</span>
+                    <span class="badge-disney">Disney+ / YouTube</span>
+                </div>
+                <img src="reserve.png" alt="Reserve Cup" class="logo-torneo">
+            </div>
+            <div class="card">
+                <div class="card-info">
+                    <span class="card-date">Viernes 23 de Enero - 22:00 ARG</span>
+                    <span class="card-players" style="color: #d35400;">A. Tapia / A. Galán vs<br>F. Chingotto / A. Coello</span>
+                    <span class="badge-disney">Disney+ / YouTube</span>
+                </div>
+                <img src="reserve.png" alt="Reserve Cup" class="logo-torneo">
+            </div>
+            <div class="card">
+                <div class="card-info">
+                    <span class="card-date">Sábado 24 de Enero</span>
+                    <span class="card-players">GRAN FINAL MIAMI<br>Definición del trofeo</span>
+                    <span class="badge-disney">Disney+ / YouTube</span>
+                </div>
+                <img src="reserve.png" alt="Reserve Cup" class="logo-torneo">
+            </div>
+        </div>
+
+        <span class="section-tag">Siguientes Fechas</span>
+        <div class="grid-container">
+            <div class="card">
+                <div class="card-info">
+                    <span class="card-date">28 Ene al 01 Feb</span>
+                    <span class="card-players">Hexagon Cup Madrid</span>
+                    <span class="badge-info">YouTube Official</span>
+                </div>
+                <img src="hexagon.png" alt="Hexagon" class="logo-torneo">
+            </div>
+        </div>
+
+        <div class="footer-promo">
+            <p>🎾 ¿Querés recibir alertas en tu celular?</p>
+            <a href="https://www.instagram.com/dondeverpadel" target="_blank" style="color: var(--primary); font-weight: bold; text-decoration: none; font-size: 1.4em;">Seguinos en Instagram ➜</a>
+        </div>
+
+    </div>
+
+    <script>
+        const countdownDate = new Date("Feb 23, 2026 09:00:00").getTime();
+        setInterval(function() {
+            const now = new Date().getTime();
+            const distance = countdownDate - now;
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            document.getElementById("timer").innerHTML = days + "d " + hours + "h " + minutes + "m " + seconds + "s ";
+        }, 1000);
+    </script>
+</body>
+</html>
